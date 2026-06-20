@@ -1,0 +1,44 @@
+{
+    "description": "Multi-class lung and trachea segmentation mask",
+    "subject_id": "BPD-Neo-30",
+    "source_files": {
+        "image": "image.nii.gz",
+        "lung": "lung_seg.nii.gz",
+        "trachea": "trachea_seg.nii.gz"
+    },
+    "labels": {
+        "0": {
+            "name": "Background",
+            "rgb": [
+                0,
+                0,
+                0
+            ]
+        },
+        "1": {
+            "name": "Lung",
+            "rgb": [
+                255,
+                127,
+                80
+            ]
+        },
+        "2": {
+            "name": "Trachea",
+            "rgb": [
+                0,
+                128,
+                128
+            ]
+        }
+    },
+    "overlap_policy": {
+        "description": "If binary lung and trachea masks overlap, trachea overwrites lung.",
+        "combination_order": [
+            "lung",
+            "trachea"
+        ],
+        "overlap_voxels": 0
+    },
+    "output_dtype": "uint8"
+}

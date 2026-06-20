@@ -1,0 +1,72 @@
+{
+    "description": "Multi-class lung and trachea segmentation mask",
+    "subject_id": "BPD-Neo-15",
+    "labels": {
+        "0": {
+            "name": "Background",
+            "rgb": [
+                0,
+                0,
+                0
+            ]
+        },
+        "1": {
+            "name": "Lung",
+            "rgb": [
+                255,
+                127,
+                80
+            ]
+        },
+        "2": {
+            "name": "Trachea",
+            "rgb": [
+                0,
+                128,
+                128
+            ]
+        }
+    },
+    "source_files": {
+        "image": "image.nii.gz",
+        "lung": "lung_seg.nii.gz",
+        "trachea": "trachea_seg.nii.gz"
+    },
+    "geometry_handling": {
+        "mode": "force_index_alignment",
+        "lung": {
+            "original_shape": [
+                224,
+                224,
+                44
+            ],
+            "same_shape": true,
+            "same_affine": false,
+            "resampled_to_image_grid": false,
+            "affine_repaired_by_index_alignment": true,
+            "foreground_voxels": 129339
+        },
+        "trachea": {
+            "original_shape": [
+                224,
+                224,
+                44
+            ],
+            "same_shape": true,
+            "same_affine": false,
+            "resampled_to_image_grid": false,
+            "affine_repaired_by_index_alignment": true,
+            "foreground_voxels": 454
+        },
+        "note": "normal_resample_if_needed uses affine-aware nearest-neighbor resampling. force_index_alignment ignores inconsistent source mask affine only when the mask array shape matches the image array shape, then saves the output using image.nii.gz affine/header."
+    },
+    "overlap_policy": {
+        "description": "If lung and trachea overlap, trachea overwrites lung.",
+        "combination_order": [
+            "lung",
+            "trachea"
+        ],
+        "overlap_voxels": 6
+    },
+    "output_dtype": "uint8"
+}
