@@ -1,0 +1,7 @@
+Fold,Accuracy,Dice,IoU,Precision,Sensitivity,Specificity,FNR,FPR
+1,tensor(86.8929),tensor(52.9301),tensor(46.8773),tensor(52.9526),tensor(53.3990),tensor(53.3990),tensor(46.6010),tensor(46.6010)
+2,tensor(87.9689),tensor(50.2911),tensor(45.8266),tensor(50.3352),tensor(50.2971),tensor(50.2971),tensor(49.7029),tensor(49.7029)
+3,tensor(87.8068),tensor(52.1802),tensor(46.8439),tensor(52.3455),tensor(52.1188),tensor(52.1188),tensor(47.8812),tensor(47.8812)
+4,tensor(86.1309),tensor(55.9852),tensor(48.3996),tensor(55.9924),tensor(55.9847),tensor(55.9847),tensor(44.0152),tensor(44.0152)
+5,tensor(86.9480),tensor(54.4021),tensor(47.7994),tensor(54.5885),tensor(54.2422),tensor(54.2422),tensor(45.7578),tensor(45.7578)
+Mean,87.1495,53.1577,47.1493,53.2428,53.2084,53.2084,46.7916,46.7916
